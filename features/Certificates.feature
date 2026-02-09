@@ -24,8 +24,8 @@ Feature: Certificates Module
         And Validate certificate deleted message if fired successfully
 
         Examples:
-            | username                      | password    |
-            | vishnu.nangunuri@kanerika.com | Viya121898@ |
+            | username                      | password      |
+            | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
 
 
@@ -58,8 +58,8 @@ Feature: Certificates Module
 
 
         Examples:
-            | username                      | password    |
-            | vishnu.nangunuri@kanerika.com | Viya121898@ |
+            | username                      | password      |
+            | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
 
     @Regression
@@ -88,8 +88,8 @@ Feature: Certificates Module
         Then I validate the count is decremented by one
 
         Examples:
-            | username                      | password    |
-            | vishnu.nangunuri@kanerika.com | Viya121898@ |
+            | username                      | password      |
+            | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
 
     @Regression
@@ -111,8 +111,8 @@ Feature: Certificates Module
         And Validate certificate creation message is fired successfully
 
         Examples:
-            | username                      | password    |
-            | vishnu.nangunuri@kanerika.com | Viya121898@ |
+            | username                      | password      |
+            | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
 
 
@@ -140,8 +140,8 @@ Feature: Certificates Module
         Then I click on confirm delete button
 
         Examples:
-            | username                      | password    |
-            | vishnu.nangunuri@kanerika.com | Viya121898@ |
+            | username                      | password      |
+            | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
 
     @Regression
@@ -168,8 +168,8 @@ Feature: Certificates Module
         Then I click on confirm delete button
 
         Examples:
-            | username                      | password    |
-            | vishnu.nangunuri@kanerika.com | Viya121898@ |
+            | username                      | password      |
+            | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
 
     @Regression
@@ -195,8 +195,8 @@ Feature: Certificates Module
         Then I click on confirm delete button
 
         Examples:
-            | username                      | password    |
-            | vishnu.nangunuri@kanerika.com | Viya121898@ |
+            | username                      | password      |
+            | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
 
     @Regression
@@ -224,10 +224,10 @@ Feature: Certificates Module
         Then I click on confirm delete button
 
         Examples:
-            | username                      | password    |
-            | vishnu.nangunuri@kanerika.com | Viya121898@ |
+            | username                      | password      |
+            | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
-@Regression
+    @Regression
 
     Scenario Outline: Validate sorting for column Added By column
         Given I open the DS application
@@ -252,6 +252,6 @@ Feature: Certificates Module
         Then I click on confirm delete button
 
         Examples:
-            | username                      | password    |
-            | vishnu.nangunuri@kanerika.com | Viya121898@ |
+            | username                      | password      |
+            | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
