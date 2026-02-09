@@ -4,212 +4,369 @@
     "elements": [
       {
         "description": "",
-        "id": "groups-module;validate-a-group-can-be-created",
+        "id": "groups-module;validate-staff-can-be-added-on-group-creation-and-validate-the-added-count-of-members",
         "keyword": "Scenario Outline",
-        "line": 25,
-        "name": "Validate a group can be created",
+        "line": 66,
+        "name": "Validate Staff can be added on group creation and validate the added count of members",
         "steps": [
           {
             "keyword": "Before",
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 2008217499
+              "duration": 408192000
             }
           },
           {
             "arguments": [],
             "keyword": "Given ",
-            "line": 7,
+            "line": 33,
             "name": "I open the DS application",
             "match": {
               "location": "features\\step_definitions\\loginpage_Step_Definition.js:7"
             },
             "result": {
               "status": "passed",
-              "duration": 4542636099
+              "duration": 2511832599
             }
           },
           {
             "arguments": [],
             "keyword": "When ",
-            "line": 8,
-            "name": "I login with \"vishnu.nangunuri@kanerika.com\" and \"Viya121898@\"",
+            "line": 34,
+            "name": "I login with \"vishnu.nangunuri@kanerika.com\" and \"Vishumona432@\"",
             "match": {
               "location": "features\\step_definitions\\loginpage_Step_Definition.js:16"
             },
             "result": {
               "status": "passed",
-              "duration": 3235926199
+              "duration": 2101917300
             }
           },
           {
             "arguments": [],
             "keyword": "Then ",
-            "line": 9,
+            "line": 35,
             "name": "I Click on Login button",
             "match": {
               "location": "features\\step_definitions\\loginpage_Step_Definition.js:22"
             },
             "result": {
               "status": "passed",
-              "duration": 144600998
+              "duration": 58217798
             }
           },
           {
             "arguments": [],
             "keyword": "And ",
-            "line": 10,
+            "line": 36,
             "name": "Click on Launch button",
             "match": {
               "location": "features\\step_definitions\\loginpage_Step_Definition.js:28"
             },
             "result": {
               "status": "passed",
-              "duration": 10357647698
+              "duration": 7812085899
             }
           },
           {
             "arguments": [],
             "keyword": "Then ",
-            "line": 11,
+            "line": 37,
             "name": "Validate user logged in to the DS Homepage",
             "match": {
               "location": "features\\step_definitions\\loginpage_Step_Definition.js:34"
             },
             "result": {
               "status": "passed",
-              "duration": 11772030599
+              "duration": 10589695999
             }
           },
           {
             "arguments": [],
             "keyword": "And ",
-            "line": 12,
+            "line": 38,
             "name": "Validate the user is logged in with Tennessee Dot",
             "match": {
               "location": "features\\step_definitions\\projectphotos_step_definition.js:246"
             },
             "result": {
-              "status": "passed",
-              "duration": 1162226600
+              "status": "failed",
+              "duration": 30074249800,
+              "error_message": "locator.hover: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a[href=\"/\"]')\u001b[22m\n\u001b[2m    - locator resolved to <a href=\"/\" class=\"css-5k1n1y\">…</a>\u001b[22m\n\u001b[2m  - attempting hover action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible and stable\u001b[22m\n\u001b[2m      - element is visible and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div opacity=\"0.3\" class=\"MuiBox-root css-146l3ng\" data-testid=\"backdropLoadingTestId\">…</div> from <div class=\"css-d6z1la\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying hover action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible and stable\u001b[22m\n\u001b[2m      - element is visible and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div opacity=\"0.3\" class=\"MuiBox-root css-146l3ng\" data-testid=\"backdropLoadingTestId\">…</div> from <div class=\"css-d6z1la\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying hover action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    - waiting for element to be visible and stable\u001b[22m\n\u001b[2m    - element is visible and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - <div opacity=\"0.3\" class=\"MuiBox-root css-146l3ng\" data-testid=\"backdropLoadingTestId\">…</div> from <div class=\"css-d6z1la\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  55 × retrying hover action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\u001b[2m       - waiting for element to be visible and stable\u001b[22m\n\u001b[2m       - element is visible and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <div aria-hidden=\"true\" class=\"MuiBackdrop-root MuiModal-backdrop css-14dl35y\"></div> from <div role=\"presentation\" class=\"MuiModal-root css-1trs2yo\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m  - retrying hover action\u001b[22m\n\u001b[2m    - waiting 500ms\u001b[22m\n\n    at OpsPortalPage.hoverOnOpsPortalIcon (D:\\DSPlaywright-cucumber-automation\\page_object\\OpsPortalPage.js:57:31)\n    at CustomWorld.<anonymous> (D:\\DSPlaywright-cucumber-automation\\features\\step_definitions\\projectphotos_step_definition.js:248:30)"
             }
           },
           {
             "arguments": [],
             "keyword": "Then ",
-            "line": 13,
+            "line": 39,
             "name": "I click on the Groups tab",
             "match": {
               "location": "features\\step_definitions\\groups_step_definition.js:5"
             },
             "result": {
-              "status": "passed",
-              "duration": 192329799
+              "status": "skipped",
+              "duration": 0
             }
           },
           {
             "arguments": [],
             "keyword": "And ",
-            "line": 14,
+            "line": 40,
             "name": "Validate that I am on the groups page",
             "match": {
               "location": "features\\step_definitions\\groups_step_definition.js:11"
             },
             "result": {
-              "status": "passed",
-              "duration": 13759398
+              "status": "skipped",
+              "duration": 0
             }
           },
           {
             "arguments": [],
             "keyword": "Then ",
-            "line": 15,
+            "line": 41,
             "name": "I click on create group button",
             "match": {
               "location": "features\\step_definitions\\groups_step_definition.js:16"
             },
             "result": {
-              "status": "passed",
-              "duration": 141448598
+              "status": "skipped",
+              "duration": 0
             }
           },
           {
             "arguments": [],
             "keyword": "And ",
-            "line": 16,
+            "line": 42,
             "name": "I enter the Group name as \"Group Name\"",
             "match": {
               "location": "features\\step_definitions\\groups_step_definition.js:21"
             },
             "result": {
-              "status": "passed",
-              "duration": 63594300
+              "status": "skipped",
+              "duration": 0
             }
           },
           {
             "arguments": [],
             "keyword": "Then ",
-            "line": 17,
+            "line": 43,
             "name": "I enter the Group description as \"Group Description\"",
             "match": {
               "location": "features\\step_definitions\\groups_step_definition.js:30"
             },
             "result": {
-              "status": "passed",
-              "duration": 49573699
+              "status": "skipped",
+              "duration": 0
             }
           },
           {
             "arguments": [],
             "keyword": "And ",
-            "line": 18,
+            "line": 44,
             "name": "I click on save button while group creation",
             "match": {
               "location": "features\\step_definitions\\groups_step_definition.js:37"
             },
             "result": {
-              "status": "passed",
-              "duration": 91685300
+              "status": "skipped",
+              "duration": 0
             }
           },
           {
             "arguments": [],
             "keyword": "Then ",
-            "line": 19,
+            "line": 45,
             "name": "I validate the success message for the group creation",
             "match": {
               "location": "features\\step_definitions\\groups_step_definition.js:42"
             },
             "result": {
-              "status": "passed",
-              "duration": 907637898
+              "status": "skipped",
+              "duration": 0
             }
           },
           {
             "arguments": [],
             "keyword": "And ",
-            "line": 20,
-            "name": "I click on back button",
+            "line": 46,
+            "name": "I click on Group staffing",
             "match": {
-              "location": "features\\step_definitions\\groups_step_definition.js:47"
+              "location": "features\\step_definitions\\groups_step_definition.js:60"
             },
             "result": {
-              "status": "passed",
-              "duration": 113287499
+              "status": "skipped",
+              "duration": 0
             }
           },
           {
             "arguments": [],
             "keyword": "Then ",
-            "line": 21,
-            "name": "Validate the created is present in the list of groups",
+            "line": 47,
+            "name": "I fetch the count of members assigned to the group",
             "match": {
-              "location": "features\\step_definitions\\groups_step_definition.js:52"
+              "location": "features\\step_definitions\\groups_step_definition.js:66"
             },
             "result": {
-              "status": "passed",
-              "duration": 953171399
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 48,
+            "name": "I add the first member from the page number one",
+            "match": {
+              "location": "features\\step_definitions\\groups_step_definition.js:73"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 49,
+            "name": "Validate the success message on adding staff from page one",
+            "match": {
+              "location": "features\\step_definitions\\groups_step_definition.js:79"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 50,
+            "name": "I validate the members count got incremented by one",
+            "match": {
+              "location": "features\\step_definitions\\groups_step_definition.js:85"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 51,
+            "name": "I Navigate to page number two",
+            "match": {
+              "location": "features\\step_definitions\\groups_step_definition.js:99"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 52,
+            "name": "I fetch the count of members assigned to the group after page one assignment",
+            "match": {
+              "location": "features\\step_definitions\\groups_step_definition.js:105"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 53,
+            "name": "I add the first member from the page number two",
+            "match": {
+              "location": "features\\step_definitions\\groups_step_definition.js:112"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 54,
+            "name": "Validate the success message on adding staff from page two",
+            "match": {
+              "location": "features\\step_definitions\\groups_step_definition.js:118"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 55,
+            "name": "I fetch the count of members assigned to the group after page two assignment",
+            "match": {
+              "location": "features\\step_definitions\\groups_step_definition.js:125"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 56,
+            "name": "I validate the members count got incremented by one after adding members in page two",
+            "match": {
+              "location": "features\\step_definitions\\groups_step_definition.js:133"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 57,
+            "name": "I click on back button",
+            "match": {
+              "location": "features\\step_definitions\\groups_step_definition.js:47"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 58,
+            "name": "I enter the Group name in the search result as \"Group Name\"",
+            "match": {
+              "location": "features\\step_definitions\\groups_step_definition.js:143"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 59,
+            "name": "Validate the members count on the group list row matches the members inside the group",
+            "match": {
+              "location": "features\\step_definitions\\groups_step_definition.js:149"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
             }
           },
           {
@@ -217,18 +374,18 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 302100
+              "duration": 97099
             }
           }
         ],
         "tags": [
           {
             "name": "@Regression",
-            "line": 3
+            "line": 29
           },
           {
             "name": "@Now",
-            "line": 3
+            "line": 29
           }
         ],
         "type": "scenario"

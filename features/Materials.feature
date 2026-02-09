@@ -10,7 +10,7 @@ Feature: Materials Module
         Then Validate user logged in to the DS Homepage
         And Validate the user is logged in with Tennessee Dot
         Then Click on Material certificates page
-        When Ensure no materials are present in the table 
+        When Ensure no materials are present in the table
         Then Click on plus icon
         And Click on Add new material button
         Then Enter the Material Name as "Test Material"
@@ -26,8 +26,8 @@ Feature: Materials Module
 
 
         Examples:
-            | username                      | password    |
-            | vishnu.nangunuri@kanerika.com | Viya121898@ |
+            | username                      | password      |
+            | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
 
     @Regression
@@ -55,8 +55,8 @@ Feature: Materials Module
 
 
         Examples:
-            | username                      | password    |
-            | vishnu.nangunuri@kanerika.com | Viya121898@ |
+            | username                      | password      |
+            | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
 
     @Regression
@@ -87,8 +87,8 @@ Feature: Materials Module
         Then Validate the updated material is not present in the table after the deletion
 
         Examples:
-            | username                      | password    |
-            | vishnu.nangunuri@kanerika.com | Viya121898@ |
+            | username                      | password      |
+            | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
     @Regression
 
@@ -116,8 +116,8 @@ Feature: Materials Module
 
 
         Examples:
-            | username                      | password    |
-            | vishnu.nangunuri@kanerika.com | Viya121898@ |
+            | username                      | password      |
+            | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
 
     @Regression
@@ -149,8 +149,8 @@ Feature: Materials Module
 
 
         Examples:
-            | username                      | password    |
-            | vishnu.nangunuri@kanerika.com | Viya121898@ |
+            | username                      | password      |
+            | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
     @Regression
 
@@ -177,8 +177,8 @@ Feature: Materials Module
 
 
         Examples:
-            | username                      | password    |
-            | vishnu.nangunuri@kanerika.com | Viya121898@ |
+            | username                      | password      |
+            | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
 
     @Regression
@@ -203,8 +203,8 @@ Feature: Materials Module
 
 
         Examples:
-            | username                      | password    |
-            | vishnu.nangunuri@kanerika.com | Viya121898@ |
+            | username                      | password      |
+            | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
 
 
@@ -234,14 +234,14 @@ Feature: Materials Module
 
 
         Examples:
-            | username                      | password    |
-            | vishnu.nangunuri@kanerika.com | Viya121898@ |
+            | username                      | password      |
+            | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
 
 
     @Regression
 
-    Scenario Outline: Validate functionality of adding a new material form NUX screen 
+    Scenario Outline: Validate functionality of adding a new material form NUX screen
         Given I open the DS application
         When I login with "<username>" and "<password>"
         Then I Click on Login button
@@ -250,7 +250,7 @@ Feature: Materials Module
         And Validate the user is logged in with Tennessee Dot
         Then Click on Material certificates page
         When Ensure no materials are present in the table
-        Then click on add new material text from the table 
+        Then click on add new material text from the table
         Then Enter the Material Name as "Test Material"
         Then Click on Submit button
         And Validate the sucess mesaage for material creation
@@ -261,14 +261,14 @@ Feature: Materials Module
         Then Validate the material is not present in the table after the deletion
 
         Examples:
-            | username                      | password    |
-            | vishnu.nangunuri@kanerika.com | Viya121898@ |
+            | username                      | password      |
+            | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
 
 
-@Regression 
+    @Regression
 
-    Scenario Outline: Validate Error message is thrown adding an existing material 
+    Scenario Outline: Validate Error message is thrown adding an existing material
         Given I open the DS application
         When I login with "<username>" and "<password>"
         Then I Click on Login button
@@ -295,11 +295,11 @@ Feature: Materials Module
 
 
         Examples:
-            | username                      | password    |
-            | vishnu.nangunuri@kanerika.com | Viya121898@ |
+            | username                      | password      |
+            | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
 
-    @Regression 
+    @Regression
 
     Scenario Outline: Validate the functionality of sorting for Date added column
         Given I open the DS application
@@ -315,8 +315,8 @@ Feature: Materials Module
         Then Click on Submit button
         And Validate the sucess mesaage for material creation
         Then Validate the created material is in the table
-        Then fetch all the dates for the created materials 
-        Then click on ascending order button for the date column 
+        Then fetch all the dates for the created materials
+        Then click on ascending order button for the date column
         And Validate the materials are sorted in ascending order based on the date
         Then click on descending order button for the date column
         And Validate the materials are sorted in descending order based on the date
@@ -324,11 +324,11 @@ Feature: Materials Module
         Then Click on Delete button
 
         Examples:
-            | username                      | password    |
-            | vishnu.nangunuri@kanerika.com | Viya121898@ |
+            | username                      | password      |
+            | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
 
- @Regression
+    @Regression
 
     Scenario Outline: Validate the functionality of sorting for Added By column
         Given I open the DS application
@@ -344,8 +344,8 @@ Feature: Materials Module
         Then Click on Submit button
         And Validate the sucess mesaage for material creation
         Then Validate the created material is in the table
-        Then fetch all the names for the  created materials 
-        Then click on ascending order button for the Added by column 
+        Then fetch all the names for the  created materials
+        Then click on ascending order button for the Added by column
         And Validate the names are sorted in ascending order
         Then click on descending order button for the Added by column
         And Validate the names are sorted in descending order
@@ -353,8 +353,7 @@ Feature: Materials Module
         Then Click on Delete button
 
         Examples:
-            | username                      | password    |
-            | vishnu.nangunuri@kanerika.com | Viya121898@ |
+            | username                      | password      |
+            | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
-        
-        
+
