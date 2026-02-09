@@ -20,8 +20,8 @@ Feature: project photos Module
         Then validate the photo is uploaded successfully and success message is displayed
 
         Examples:
-            | username                      | password    |
-            | vishnu.nangunuri@kanerika.com | Viya121898@ |
+            | username                      | password      |
+            | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
 
     @Regression
@@ -44,8 +44,8 @@ Feature: project photos Module
         Then validate the photo is deleted successfully and success message is displayed
 
         Examples:
-            | username                      | password    |
-            | vishnu.nangunuri@kanerika.com | Viya121898@ |
+            | username                      | password      |
+            | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
 
     @Regression
@@ -71,8 +71,8 @@ Feature: project photos Module
         Then validate the photo gallery count is decremented by one
 
         Examples:
-            | username                      | password    |
-            | vishnu.nangunuri@kanerika.com | Viya121898@ |
+            | username                      | password      |
+            | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
 
 
@@ -96,8 +96,8 @@ Feature: project photos Module
         Then validate the photo is downloaded successfully
 
         Examples:
-            | username                      | password    |
-            | vishnu.nangunuri@kanerika.com | Viya121898@ |
+            | username                      | password      |
+            | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
 
 
@@ -123,8 +123,8 @@ Feature: project photos Module
         Then validate the first photo is downloaded successfully from preview mode
 
         Examples:
-            | username                      | password    |
-            | vishnu.nangunuri@kanerika.com | Viya121898@ |
+            | username                      | password      |
+            | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
 
     @Regression
@@ -150,8 +150,8 @@ Feature: project photos Module
 
 
         Examples:
-            | username                      | password    |
-            | vishnu.nangunuri@kanerika.com | Viya121898@ |
+            | username                      | password      |
+            | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
 
     @Regression
@@ -176,8 +176,8 @@ Feature: project photos Module
         Then validate the photo is deleted successfully and success message is displayed
 
         Examples:
-            | username                      | password    |
-            | vishnu.nangunuri@kanerika.com | Viya121898@ |
+            | username                      | password      |
+            | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
 
 
@@ -206,8 +206,8 @@ Feature: project photos Module
         Then validate the photo is deleted successfully and success message is displayed
 
         Examples:
-            | username                      | password    |
-            | vishnu.nangunuri@kanerika.com | Viya121898@ |
+            | username                      | password      |
+            | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
 
 
@@ -235,8 +235,8 @@ Feature: project photos Module
 
 
         Examples:
-            | username                      | password    |
-            | vishnu.nangunuri@kanerika.com | Viya121898@ |
+            | username                      | password      |
+            | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
 
 
@@ -266,12 +266,12 @@ Feature: project photos Module
 
 
         Examples:
-            | username                      | password    |
-            | vishnu.nangunuri@kanerika.com | Viya121898@ |
+            | username                      | password      |
+            | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
 
 
-@Regression
+    @Regression
 
     Scenario Outline: Validate the photo count matches on project card, project dashboard, project gallery after uploading a photo
 
@@ -300,12 +300,12 @@ Feature: project photos Module
 
 
         Examples:
-            | username                      | password    |
-            | vishnu.nangunuri@kanerika.com | Viya121898@ |
+            | username                      | password      |
+            | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
 
 
-@Regression
+    @Regression
 
     Scenario Outline: Validate user can upload photo from project global level using NUX
 
@@ -323,7 +323,7 @@ Feature: project photos Module
         Then upload a photo from loacal system
         Then validate the photo is uploaded successfully globally and success message is displayed
 
-        
+
         Examples:
-            | username                      | password    |
-            | vishnu.nangunuri@kanerika.com | Viya121898@ |
+            | username                      | password      |
+            | vishnu.nangunuri@kanerika.com | Vishumona432@ |
