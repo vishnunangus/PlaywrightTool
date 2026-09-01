@@ -23,6 +23,7 @@ class CustomWorld {
   }
 
   async launchBrowser() {
+<<<<<<< HEAD
     this.browser = await chromium.launch({
       headless: false,
       args: ['--start-maximized']
@@ -32,6 +33,10 @@ class CustomWorld {
       viewport: null
     });
 
+=======
+    this.browser = await chromium.launch({ headless: true });
+    this.context = await this.browser.newContext();
+>>>>>>> 2c4197ce4e472dc7ad8ee3271a1bed120a1d83d5
     this.page = await this.context.newPage();
     this.POManager = new POManager(this.page);
     this.materialpage = this.POManager.getMaterialPage();

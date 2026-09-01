@@ -1,6 +1,6 @@
 Feature: Login
 
-    @Regression
+    @Regression @now
 
     Scenario Outline: Valid login
         Given I open the DS application

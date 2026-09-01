@@ -227,7 +227,11 @@ Feature: Certificates Module
             | username                      | password      |
             | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
+<<<<<<< HEAD
     @Regression 
+=======
+    @Regression
+>>>>>>> 2c4197ce4e472dc7ad8ee3271a1bed120a1d83d5
 
     Scenario Outline: Validate sorting for column Added By column
         Given I open the DS application

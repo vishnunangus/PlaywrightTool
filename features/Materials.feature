@@ -266,7 +266,11 @@ Feature: Materials Module
 
 
 
+<<<<<<< HEAD
     @Regression 
+=======
+    @Regression
+>>>>>>> 2c4197ce4e472dc7ad8ee3271a1bed120a1d83d5
 
     Scenario Outline: Validate Error message is thrown adding an existing material
         Given I open the DS application
@@ -299,7 +303,7 @@ Feature: Materials Module
             | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
 
-    @Regression 
+    @Regression
 
     Scenario Outline: Validate the functionality of sorting for Date added column
         Given I open the DS application
@@ -328,7 +332,11 @@ Feature: Materials Module
             | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
 
+<<<<<<< HEAD
     @Regression 
+=======
+    @Regression
+>>>>>>> 2c4197ce4e472dc7ad8ee3271a1bed120a1d83d5
 
     Scenario Outline: Validate the functionality of sorting for Added By column
         Given I open the DS application

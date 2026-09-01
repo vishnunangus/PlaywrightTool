@@ -271,7 +271,7 @@ Feature: project photos Module
 
 
 
-    @Regression @Retry
+@Regression
 
     Scenario Outline: Validate the photo count matches on project card, project dashboard, project gallery after uploading a photo
 
@@ -305,7 +305,7 @@ Feature: project photos Module
 
 
 
-    @Regression 
+@Regression
 
     Scenario Outline: Validate user can upload photo from project global level using NUX
 
