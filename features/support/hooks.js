@@ -18,14 +18,20 @@ class CustomWorld {
     this.allprojectsdashboardpage = null;
     this.projectdashboardpage = null;
     this.groupspage = null;
-
+    this.staffpage= null;
 
   }
 
-
   async launchBrowser() {
-    this.browser = await chromium.launch({ headless: true });
-    this.context = await this.browser.newContext();
+    this.browser = await chromium.launch({
+      headless: false,
+      args: ['--start-maximized']
+    });
+
+    this.context = await this.browser.newContext({
+      viewport: null
+    });
+
     this.page = await this.context.newPage();
     this.POManager = new POManager(this.page);
     this.materialpage = this.POManager.getMaterialPage();
@@ -35,6 +41,8 @@ class CustomWorld {
     this.allprojectsdashboardpage = this.POManager.getAllProjectsDashboardPage();
     this.projectdashboardpage = this.POManager.getProjectDashboardPage();
     this.groupspage = this.POManager.getGroupsPage();
+    this.staffpage = this.POManager.getStaffPage();
+
 
   }
 }
@@ -55,7 +63,7 @@ AfterStep(async function ({ result }) {
 });
 
 After(async function () {
- // await this.browser.close();
+  // await this.browser.close();
 });
 
 module.exports = { CustomWorld };

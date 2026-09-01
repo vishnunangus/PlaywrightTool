@@ -8,11 +8,12 @@ module.exports = defineConfig({
   workers: 1,   // run sequentially for easier debugging
   use: {
     browserName: 'chromium',
-    headless: false,    // browser UI visible
+    headless: true,    // false browser UI visible
     screenshot: 'only-on-failure',
-    video: 'retain-on-failure'
+    video: 'retain-on-failure',
+    
   },
   reporter: [['html'],
   ['list'],
-  ['allure-playwright']], // generate HTML report
+  ['allure-playwright']], // generate HTML reportn
 });

@@ -1,6 +1,6 @@
 Feature: Materials Module
 
-    @Regression
+    @Regression 
 
     Scenario Outline: Create a new material
         Given I open the DS application
@@ -30,7 +30,7 @@ Feature: Materials Module
             | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
 
-    @Regression
+    @Regression 
 
     Scenario Outline: Create a new material and delete the material
         Given I open the DS application
@@ -59,7 +59,7 @@ Feature: Materials Module
             | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
 
-    @Regression
+    @Regression 
 
     Scenario Outline: Create a new material, edit material and delete the material
         Given I open the DS application
@@ -90,7 +90,7 @@ Feature: Materials Module
             | username                      | password      |
             | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
-    @Regression
+    @Regression 
 
     Scenario Outline: Validate details of the material created
         Given I open the DS application
@@ -120,7 +120,7 @@ Feature: Materials Module
             | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
 
-    @Regression
+    @Regression 
 
     Scenario Outline: Validate the search functionality of the material module
         Given I open the DS application
@@ -152,7 +152,7 @@ Feature: Materials Module
             | username                      | password      |
             | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
-    @Regression
+    @Regression 
 
     Scenario Outline: Validate the count after creating and deleting a material
         Given I open the DS application
@@ -208,7 +208,7 @@ Feature: Materials Module
 
 
 
-    @Regression
+    @Regression 
 
     Scenario Outline: Validate functionality of sorting the columns material names
         Given I open the DS application
@@ -266,7 +266,7 @@ Feature: Materials Module
 
 
 
-    @Regression
+    @Regression 
 
     Scenario Outline: Validate Error message is thrown adding an existing material
         Given I open the DS application
@@ -299,7 +299,7 @@ Feature: Materials Module
             | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
 
-    @Regression
+    @Regression 
 
     Scenario Outline: Validate the functionality of sorting for Date added column
         Given I open the DS application
@@ -328,7 +328,7 @@ Feature: Materials Module
             | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
 
-    @Regression
+    @Regression 
 
     Scenario Outline: Validate the functionality of sorting for Added By column
         Given I open the DS application

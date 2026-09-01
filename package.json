@@ -7,7 +7,8 @@
     "test": "cucumber-js --require ./features/step_definitions/**/*.js --require ./features/support/**/*.js --format json:reports/cucumber_report.json",
     "report": "node generate-html-report.js",
     "test:now": "cucumber-js --tags \"@Now\" --format json:reports/cucumber_report.json",
-    "test:regression": "cucumber-js --tags \"@regression\" --format json:reports/cucumber_report.json"
+    "test:regression": "cucumber-js --tags \"@regression\" --format json:reports/cucumber_report.json",
+    "test:Failed": "cucumber-js --tags \"@Failed\" --format json:reports/cucumber_report.json"
   },
   "keywords": [],
   "author": "",
@@ -22,6 +23,7 @@
     "@types/xlsx": "^0.0.35",
     "allure-cucumberjs": "^3.4.2",
     "allure-js-commons": "^3.4.2",
+    "allure-playwright": "^3.4.2",
     "cross-env": "^10.0.0",
     "cucumber-html-reporter": "^6.0.0",
     "playwright": "^1.55.0"

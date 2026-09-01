@@ -7,7 +7,7 @@ class LoginPage {
         this.passwordfield = page.locator("input[name='password']");
         this.submit_btn = page.getByText('Log In');
         this.launch_btn = page.locator('a[href="https://testing.agency.e-dot.com"]');
-        this.logout_btn = page.locator('svg[data-testid="SignOutIcon"]');
+        this.logout_btn = page.locator('button[data-testid="logoutButtonTestId"]');
 
     }
 

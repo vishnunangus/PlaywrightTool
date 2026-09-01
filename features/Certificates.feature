@@ -1,6 +1,6 @@
 Feature: Certificates Module
 
-    @Regression
+    @Regression 
 
     Scenario Outline: Create a new certificate
         Given I open the DS application
@@ -29,7 +29,7 @@ Feature: Certificates Module
 
 
 
-    @Regression
+    @Regression 
 
     Scenario Outline: Create and edit a certificate
         Given I open the DS application
@@ -62,7 +62,7 @@ Feature: Certificates Module
             | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
 
-    @Regression
+    @Regression 
 
     Scenario Outline: Validate the count after creation and deletion of a certificate
         Given I open the DS application
@@ -116,7 +116,7 @@ Feature: Certificates Module
 
 
 
-    @Regression
+    @Regression 
 
     Scenario Outline: Validate search functionality
         Given I open the DS application
@@ -144,7 +144,7 @@ Feature: Certificates Module
             | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
 
-    @Regression
+    @Regression 
 
     Scenario Outline: Validate details of the created certificate
         Given I open the DS application
@@ -199,7 +199,7 @@ Feature: Certificates Module
             | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
 
-    @Regression
+    @Regression 
 
     Scenario Outline: Validate sorting for column Date Added column
         Given I open the DS application
@@ -227,7 +227,7 @@ Feature: Certificates Module
             | username                      | password      |
             | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
-    @Regression
+    @Regression 
 
     Scenario Outline: Validate sorting for column Added By column
         Given I open the DS application

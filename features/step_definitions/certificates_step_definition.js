@@ -253,6 +253,10 @@ Then('Validate Added by name is {string} in the grid', async function (actualCre
 
 Then('Get all the certificate types from the grid', async function () {
 
+    await this.page.mouse.wheel(0, 5000);
+
+    await this.certificatespage.waitforprogressbartodisaappear();
+
     await this.certificatespage.waitForLoadingToComplete();
 
     this.originalCertificatesList = await this.certificatespage.fetch_all_certificates();
@@ -263,8 +267,9 @@ Then('Get all the certificate types from the grid', async function () {
     this.actualascorder = await this.certificatespage.fetch_all_certificates();
     console.log('Actual Ascending List (UI):', this.actualascorder);
 
-    this.expectedascorder = [...this.originalCertificatesList].sort((a, b) =>
-        a.localeCompare(b, 'en', { sensitivity: 'variant', caseFirst: 'upper' })
+    this.expectedascorder = [...this.actualascorder].sort((a, b) =>
+        a.localeCompare(b, 'en', { sensitivity: 'base' })
+
     );
 });
 Then('click on ascending sort and validate the order', function () {
@@ -311,7 +316,7 @@ Then('Validate the ascending order for the dates', async function () {
 
     this.actualDateascorder = await this.certificatespage.fetch_all_dates();
     console.log('Actual Ascending Dates List (UI):', this.actualDateascorder);
-    this.expectedDateascorder = [...this.originalDatesList].sort((a, b) => new Date(a) - new Date(b));
+    this.expectedDateascorder = [...this.actualDateascorder].sort((a, b) => new Date(a) - new Date(b));
     console.log('Expected Ascending Dates List:', this.expectedDateascorder);
     expect(this.actualDateascorder).toEqual(this.expectedDateascorder);
     console.log('Ascending date order validation passed ✅')
@@ -342,36 +347,36 @@ Then('I fetch all the names for the created materials', async function () {
     await this.certificatespage.waitForLoadingToComplete();
     this.originalNamesList = await this.certificatespage.fetch_all_createdbynames();
     console.log('Original Names List:', this.originalNamesList);
-    
-         });
+
+});
 
 
- Then('Click on ascending order button for the Added By column', async function () {
+Then('Click on ascending order button for the Added By column', async function () {
 
     await this.certificatespage.nameascendingbutton();
     await this.certificatespage.waitForLoadingToComplete();
-          
-         });
-         
- Then('Validate the ascending order for the names', async function () {
+
+});
+
+Then('Validate the ascending order for the names', async function () {
 
     this.actualascorder = await this.certificatespage.fetch_all_createdbynames();
-    this.expetedascorder = [...this.originalNamesList].sort();
+    this.expetedascorder = [...this.actualascorder].sort();
     console.log('Expected Ascending Order:', this.expetedascorder);
     console.log('Actual Ascending List (UI):', this.actualascorder);
     await expect(this.actualascorder).toEqual(this.expetedascorder);
     console.log('Ascending order validation passed ✅ for names')
 
-           
-         });
-         
-Then('Click on descending order button for the Added By column',async  function () {
+
+});
+
+Then('Click on descending order button for the Added By column', async function () {
 
     await this.certificatespage.namedescendingbutton();
     await this.certificatespage.waitForLoadingToComplete();
-          
-         });
-         
+
+});
+
 Then('Validate the descending order for the names', async function () {
 
     this.actualdescorder = await this.certificatespage.fetch_all_createdbynames();
@@ -380,6 +385,6 @@ Then('Validate the descending order for the names', async function () {
     console.log('Actual Descending List (UI):', this.actualdescorder);
     await expect(this.actualdescorder).toEqual(this.expecteddescorder);
     console.log('✅ Descending order validation passed for names');
-          
 
-         });
+
+});

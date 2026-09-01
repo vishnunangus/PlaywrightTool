@@ -12,10 +12,10 @@ class CertificatesPage {
 
         this.page = page;
         this.certificatebtn = page.getByText("Certificate Types");
-        this.addIconbtn = page.locator("svg[data-testid='AddIcon']");
+        this.addIconbtn = page.locator('button[data-testid="addEntityButtonTestId"]');
         this.name_field = page.getByPlaceholder("Enter Certificate Type Name");
         this.description_field = page.locator("textarea");
-        this.submit_tbn = page.locator("div[class='sc-enBMOK jRFXRw'] button:nth-child(2)");
+        this.submit_tbn = page.locator('button:has-text("Submit")');
         this.delete_Btn = page.locator("ul[role='menu'] li:has-text('Delete')");
         this.confirmdelete = page.locator('button[data-testid="accessButtonTestId"]');
         this.certificateslist = page.locator("tr td:nth-child(1)");
@@ -30,6 +30,7 @@ class CertificatesPage {
         this.datedescorder = page.locator("button[title='Date Added'] svg");
         this.nameascorder = page.locator("button[title='Added By'] svg:nth-child(1)");
         this.namedescorder = page.locator("button[title='Added By'] svg");
+        this.progressbar = page.getByRole('progressbar');
 
 
     }
@@ -141,9 +142,10 @@ class CertificatesPage {
         await this.search.fill(CertificateName);
     }
     }
-    async detachprogressbar() {
+    async detachprogressbar()
+    {
 
-        await this.page.getByRole('progressbar').waitFor({ state: 'hidden' });
+        await this.progressbar.waitFor({ state: 'hidden' });
     }
 
     async getCertificateName(CertificateName)
@@ -171,7 +173,7 @@ class CertificatesPage {
 
     async dateascendingbutton() {
         await this.dateascorder.click();
-    }                                   
+    }
 
     async datedescendingbutton() {
         await this.datedescorder.click();
@@ -179,13 +181,17 @@ class CertificatesPage {
 
     async nameascendingbutton() {
         await this.nameascorder.click();
-    }   
+    }
 
     async namedescendingbutton() {
         await this.namedescorder.click();
     }
 
-     
+    async waitforprogressbartodisaappear()
+    {
+        await this.detachprogressbar.waitFor({state:'hidden'});
+    }
+
 }
 
 module.exports = { CertificatesPage };

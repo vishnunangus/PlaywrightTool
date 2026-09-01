@@ -13,21 +13,49 @@ class ProjectDashboardPage{
          /** @type {import('@playwright/test').Page} */
 
         this.page = page;
-        this.project_dashboard_photocount = page.locator("button[id='photos-button-id'] span div");
-        this.back_btn = page.locator("span[id='back-button-id']");
+        //this.project_dashboard_photocount = page.getByRole('button').filter({ hasText: 'Photos' }).locator("xpath=.//span[normalize-space()='Photos']/following-sibling::div[1]");
+        this.back_btn = page.getByRole('dialog').getByTestId('backButtonTestId');
         this.uploadphotobtn = page.getByRole('button', { name: 'Upload Photos' });
+        this.project_dashboard_photocount = page
+    .locator('button')
+    .filter({
+        has: page.locator('span').filter({
+            hasText: /^Photos$/
+        })
+    })
+    .locator('div')
+    .filter({
+        hasText: /^\d+$/
+    });
 
-
-
+this.dashboard_project_name =
+    page.locator('div[id="project-name-id"]');
 
     }
 
 
     async fetch_project_dashboard_photocount()
     {
-        const count = await this.project_dashboard_photocount.innerText();
-        const actualcount = parseInt(count, 10);
-        return actualcount;
+       const locator = this.project_dashboard_photocount.first();
+
+    await locator.waitFor({
+        state: 'visible',
+        timeout: 10000
+    });
+
+    const countText = await locator.innerText();
+
+    console.log("Raw dashboard count =", JSON.stringify(countText));
+
+    const count = Number(countText.trim());
+
+    if (Number.isNaN(count)) {
+        throw new Error(
+            `Expected dashboard photo count to be numeric, but received "${countText}"`
+        );
+    }
+
+    return count;
     }
 
     async clickonbackbutton()

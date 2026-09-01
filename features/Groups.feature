@@ -1,6 +1,6 @@
 Feature: Groups Module
 
-    @Regression
+    @Regression 
 
     Scenario Outline: Validate a group can be created
 
@@ -26,8 +26,7 @@ Feature: Groups Module
 
 
 
-    @Regression @Now
-
+    @Regression
     Scenario Outline: Validate Staff can be added on group creation and validate the added count of members
 
         Given I open the DS application

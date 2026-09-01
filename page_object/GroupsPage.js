@@ -11,17 +11,17 @@ class GroupsPage {
 
 
         this.page = page;
-        this.groups_btn = page.locator('svg[data-testid="GroupsIcon"]');
+        this.groups_btn = page.locator('a[data-testid="groupsLinkTestId"]');
         this.recently_deleted_grps_btn = page.getByText("View Recently Deleted Groups");
         this.create_grp_btn = page.getByRole('button', { name: "Create Group" });
         this.input_groupname = page.getByLabel("Group Name");
         this.input_group_description = page.getByLabel("Group Description");
         this.creation_save_btn = page.getByRole('button', { name: 'Save' });
         this.back_btn = page.locator('div:has(p:has-text("Edit Group")) a[role="button"]');
-        this.list_grpnames = page.locator("div.MuiGrid2-grid-xs-6 p");
+        this.list_grpnames = page.locator('p:has-text("Group Name_")');
         this.grp_staffing_btn = page.locator('button[role="tab"]')
-        this.members_count = page.locator("button>span>div>p");
-        this.add_Staff_btn = page.locator("svg[data-testid='SendIcon']");
+        this.members_count = page.locator("button>div>p");
+        this.add_Staff_btn = page.locator("button[data-testid='addGroupStaffMemberButtonTestId']");
         this.notificationtext = page.locator('div[id="notistack-snackbar"]');
         this.page2 = page.locator('button[aria-label="Go to page 2"]');
         this.inputsearch = page.getByPlaceholder("Search Group Name");
@@ -80,7 +80,7 @@ class GroupsPage {
     async fetch_members_count()
     {
        await this.page.waitForLoadState('networkidle');
-       await this.page.locator("span.MuiSkeleton-root").last().waitFor({ state: "hidden" },{timeout : 20000})
+       await this.page.locator("span.MuiSkeleton-root").last().waitFor({state: "hidden",timeout: 20000})
        const count =  await this.members_count.last().textContent();
        console.log("Members count is:",count)
        return Number(count);
@@ -95,7 +95,7 @@ class GroupsPage {
     async validate_staff_Successmsg()
     {
         const notification = this.notificationtext.first();
-        await expect(notification).toHaveText("Employee successfully added to group");
+        await expect(notification).toHaveText("Staff successfully added to group");
         await expect(notification).toBeVisible();
     }
 

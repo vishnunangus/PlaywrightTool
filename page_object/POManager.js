@@ -6,6 +6,8 @@ const { OpsPortalPage } = require('../page_object/OpsPortalPage')
 const { AllProjectsDashboardPage } = require('../page_object/AllProjectsDashboardPage')
 const { ProjectDashboardPage } = require('../page_object/ProjectDashboardPage')
 const { GroupsPage } = require('../page_object/GroupsPage')
+const {StaffPage} = require('../page_object/StaffPage')
+
 
 class POManager {
 
@@ -19,6 +21,7 @@ class POManager {
         this.allprojectsdashboardpage = new AllProjectsDashboardPage(page)
         this.projectdashboardpage = new ProjectDashboardPage(page)
         this.groupspage = new GroupsPage(page)
+        this.staffpage = new StaffPage(page)
     }
 
 
@@ -55,6 +58,11 @@ class POManager {
 
     getGroupsPage() {
         return this.groupspage;
+    }
+
+    getStaffPage()
+    {
+        return this.staffpage;
     }
 }
 

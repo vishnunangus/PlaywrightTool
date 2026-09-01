@@ -7,7 +7,7 @@ class MaterialPage {
 
         this.page = page;
         this.material_certificates_btn = page.locator("li a[href='/admin/material-certificates/materials']");
-        this.addIconbtn = page.locator("svg[data-testid='AddIcon']");
+        this.addIconbtn = page.locator('button[data-testid="addEntityButtonTestId"]');
         this.addMaterialbtn = page.getByText('Manually add new materials one at a time.');
         this.materialname_txtbox = page.locator("input[placeholder='Enter Material Name...']");
         this.submit_btn = page.locator('footer button:has-text("Submit")');

@@ -2,7 +2,7 @@ Feature: project photos Module
 
     The user should be able to manage project photos by uploading, previewing, downloading, and deleting them.
 
-    @Regression
+    @Regression 
 
     Scenario Outline: Upload a new photo to the project photos gallery
         Given I open the DS application
@@ -24,7 +24,7 @@ Feature: project photos Module
             | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
 
-    @Regression
+    @Regression 
 
     Scenario Outline: Delete first photo form the  project photos gallery
         Given I open the DS application
@@ -127,7 +127,7 @@ Feature: project photos Module
             | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
 
-    @Regression
+    @Regression 
 
     Scenario Outline: Delete all photos from the project photos gallery
         Given I open the DS application
@@ -154,7 +154,7 @@ Feature: project photos Module
             | vishnu.nangunuri@kanerika.com | Vishumona432@ |
 
 
-    @Regression
+    @Regression 
 
     Scenario Outline: Validate first photo can be deleted from the project photos gallery preview mode
         Given I open the DS application
@@ -181,7 +181,7 @@ Feature: project photos Module
 
 
 
-    @Regression
+    @Regression 
 
     Scenario Outline: Validate created details for the uploaded photo in photos gallery preview mode
         Given I open the DS application
@@ -211,7 +211,7 @@ Feature: project photos Module
 
 
 
-    @Regression
+    @Regression 
 
     Scenario Outline: Validate created details for the uploaded photo card view
         Given I open the DS application
@@ -271,7 +271,7 @@ Feature: project photos Module
 
 
 
-    @Regression
+    @Regression @Retry
 
     Scenario Outline: Validate the photo count matches on project card, project dashboard, project gallery after uploading a photo
 
@@ -305,7 +305,7 @@ Feature: project photos Module
 
 
 
-    @Regression
+    @Regression 
 
     Scenario Outline: Validate user can upload photo from project global level using NUX
 

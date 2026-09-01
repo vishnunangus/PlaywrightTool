@@ -4,7 +4,7 @@ class OpsPortalPage {
     constructor(page) {
 
         this.page = page;
-        this.title = page.locator('a[href="/"] div:nth-of-type(2) > span > span:nth-child(3)[title]');
+        this.title = page.locator('h1 a[href="/"] div  span[title]');
         this.dot_list = page.locator("span[class='dot-name']");
         this.loadingspinner = page.locator("div[data-testid='backdropLoadingTestId']");
         this.hover_icon = page.locator('a[href="/"]');
@@ -30,11 +30,11 @@ class OpsPortalPage {
     async fetchalldotnames()
     {
         const dotnames = [];
-        const count = await this.dot_list.count();      
+        const count = await this.dot_list.count();
         for (let i = 0; i < count; i++) {
             const dotname = await this.dot_list.nth(i).innerText();
             dotnames.push(dotname);
-        }   
+        }
 
         console.log("List of all DOT names: ", dotnames);
         return dotnames;

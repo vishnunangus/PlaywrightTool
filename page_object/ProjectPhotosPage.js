@@ -14,7 +14,7 @@ class ProjectPhotosPage {
         /** @type {import('@playwright/test').Page} */
 
         this.page = page;
-        this.btn_switchopsportal = page.locator("svg[data-testid='PortalAdminSwitcherIcon']");
+        this.btn_switchopsportal = page.locator("button[data-testid='opsPortalButtonTestId']");
         this.select__first_project = page.locator("h5[data-testid='projectsViewHeaderTitle']");
         this.btn_project_photos = page.locator("button[id='photos-button-id']");
         this.btn_uploadphoto = page.locator("button[data-testid='uploadImageButtonTestId']");
@@ -35,13 +35,9 @@ class ProjectPhotosPage {
         this.cardview_created_date_time = page.locator("span[data-testid='createdAtTestId']");
         this.cardview_created_by = page.locator("span[data-testid='createdByTestId']");
         this.summary_button = page.locator("button[data-testid='imageSummaryButtonTestId']");
-        this.summarylocator = page.locator("svg[data-testid='DWRAIIcon']");
-        this.back_btn = page.locator("button[data-testid='backButtonTestId']");
-
-
-
-
-
+        this.summarylocator = page.locator("p[data-testid='summaryTestId']");
+        this.back_btn =  page.getByRole('dialog').getByTestId('backButtonTestId');
+ 
     }
 
     async clickOnOpsPortalButton() {
@@ -231,6 +227,13 @@ class ProjectPhotosPage {
 
     {
         await this.back_btn.click();
+
+    await this.dashboard_project_name.waitFor({
+        state: 'visible',
+        timeout: 10000
+    });
+
+    console.log("Returned to Project Dashboard");
 
     }
 }
